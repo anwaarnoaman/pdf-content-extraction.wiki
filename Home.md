@@ -119,4 +119,4 @@ plt.show()
 ---
 
 ## 📧 Contact
-For any queries, feel free to open an **issue** or contact **[Your Name](mailto:your.email@example.com)**.
+For any queries, feel free to open an **issue** or contact **[Noaman Anwaar](mailto:anwaarnoaman@gmail.com)**.
